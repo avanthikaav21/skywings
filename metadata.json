@@ -1,0 +1,6 @@
+{
+  "name": "SkyWings",
+  "description": "SkyWings is a premium, production-ready flight ticket booking system featuring flight searching, booking, payments, ticket generation, and a powerful administrative panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
